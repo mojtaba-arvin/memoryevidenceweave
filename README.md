@@ -1,18 +1,50 @@
-# GitHub Repository Bootstrap
+# MemoryEvidenceWeave
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Permission-aware knowledge and temporal-memory primitives for retrieving evidence-linked facts, entities, and relations with source references, confidence, corrections, and tenant/access filtering.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Applications that retain knowledge over time need more than a collection of unqualified text snippets. They need to understand which facts came from which sources, when those facts applied, how confident the evidence is, what has been corrected, and whether the current requester is authorized to see the information.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+MemoryEvidenceWeave is an exploratory capability concept for evidence-linked knowledge retrieval and temporal memory. Its focus is traceable facts, entities, and relations under explicit permission boundaries—not generic chatbot behavior or an autonomous agent framework.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Product capabilities to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Evidence-linked facts:** retrieve information with references to the source material that supports it.
+- **Entity and relation context:** connect facts to relevant entities and relationships without losing provenance.
+- **Temporal context:** distinguish when information was observed, recorded, corrected, or applicable.
+- **Confidence and uncertainty:** preserve confidence context and avoid presenting weak or conflicting evidence as certain fact.
+- **Corrections:** represent corrected or superseded information while retaining the history needed to understand prior evidence.
+- **Permission-aware retrieval:** apply access rules and tenant boundaries so retrieval is constrained by the requester's authorization.
+- **Evidence traceability:** make source references and relevant context available for review.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are product discovery areas, not claims that retrieval accuracy, temporal correctness, or tenant isolation has been validated.
+
+## Product boundaries still to validate
+
+The concept concerns shared knowledge and memory capabilities for applications that need durable, evidence-linked retrieval. It is not a generic chatbot, a complete agent framework, or a claim that one memory representation fits every consumer.
+
+Consumer applications remain responsible for their domain policies, user experience, authorization decisions, and consequential actions. Permission filtering must not be treated as a substitute for validating identity, data rights, or tenant boundaries.
+
+The intended consumer workflows, supported information types, temporal semantics, correction lifecycle, and access-policy expectations remain open for discovery.
+
+## Product documentation
+
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No API, schema, package, service, runtime, provider, architecture, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not MemoryEvidenceWeave product functionality.
 
 ## Why this exists
 
